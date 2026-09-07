@@ -1,0 +1,15 @@
+1. DEFINITIONS
+"Confidential Information" means any proprietary data disclosed.
+"Effective Date" shall mean the date of last signature.
+
+2. INDEMNIFICATION
+The Licensee agrees to indemnify and hold harmless the Licensor from any claims.
+
+3. ARBITRATION
+Any dispute shall be resolved by binding arbitration. The parties waive any right to class action.
+
+4. TERMINATION
+This agreement may be terminated by either party without cause upon 30 days notice.
+
+5. LIMITATION OF LIABILITY
+In no event shall Licensor be liable for indirect or consequential damages.
