@@ -1,6 +1,6 @@
 
 """
-module8.py - AI-assisted Legal Document Analyzer (Hugging Face Inference API version)
+legal_analyzer.py - AI-assisted Legal Document Analyzer (Hugging Face Inference API version)
 
 This tool reads a legal document, segments it into clauses, classifies each clause,
 summarizes the content, extracts defined terms, and flags risky clauses.
